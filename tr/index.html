@@ -2,23 +2,34 @@
 <!-- html etiketi: lang="tr", içeriğin Türkçe olduğunu bildirir. Ekran okuyucular için doğru dil karşıdan yüklemesi yapar. -->
 <html lang="tr">
   <head>
-    <!-- charset: UTF-8 karakter kodlaması (Türkçe karakterler için zorunlu). -->
     <meta charset="UTF-8" />
-    <!-- viewport: Mobil cihazlarda sayfanın doğru ölçekte görünmesini sağlar. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- description: Arama motorları için Türkçe site açıklaması. -->
     <meta
       name="description"
       content="Efe Yiğit Karakuş (Reivun) kişisel portfolyo sitesi."
     />
     <meta name="author" content="Efe Yiğit Karakuş" />
-
-    <!-- CSS bağlantısı: tr/index.html 'tr/' klasörünün içinde olduğu için CSS'e doğru yol '../css/main.css'. -->
     <link rel="stylesheet" href="../css/main.css" />
-
-    <!-- title: Tarayıcı sekmesinde görünen başlık. -->
     <title>Efe Yiğit Karakuş | Kişisel Portfolyo</title>
+    <script src="../js/main.js" defer></script>
   </head>
   <body>
+  <header>
+    <a href="index.html">
+      <img src="../images/logo.png" alt="Web site logo">
+    </a>
+    <nav>
+      <label for="language-select">Dil</label>
+      <select id="language-select">
+        <option value="../index.html">English</option>
+        <option value="index.html" selected>Türkçe</option>
+      </select>
+      <ul>
+        <li><a href="../index.html">En</a></li>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
   </body>
 </html>
