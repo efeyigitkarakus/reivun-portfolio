@@ -186,7 +186,7 @@ section {
 .intro img {
     grid-column: 2;
     grid-row: 1;
-    width: 70%;
+    width: 80%;
     height: auto;
     justify-self: end;       
     border-radius: 1rem;
@@ -212,19 +212,13 @@ section {
 .plans img {
     grid-column: 1;
     grid-row: 1;
-    max-width: 90%;
+    max-width: 100%;
     height: auto;
     justify-self: start;
     border-radius: var(--border-radius);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
 }
 
-/* ==========================================================
-   Section tipografisi: h1, h2, span ve p
-   Geist fontu Google Fonts üzerinden index.html'de yüklüyor.
-   ========================================================== */
-
-/* Başlık 1 — "Efe Yiğit Karakuş" (intro bölümü) */
 section h1 {
     font-family: Geist, sans-serif;
     font-size: clamp(2.25rem, 4vw + 1rem, 3.5rem);
@@ -234,7 +228,6 @@ section h1 {
     color: var(--primary-color);
 }
 
-/* Başlık 2 — "What is My Destination?" (plans bölümü) */
 section h2 {
     font-family: Geist, sans-serif;
     font-size: clamp(1.75rem, 2.5vw + 0.75rem, 2.5rem);
@@ -244,7 +237,6 @@ section h2 {
     color: var(--primary-color);
 }
 
-/* Span — alt başlık satırları (ünvan, "Open to" vb.) */
 section span {
     font-family: Geist, sans-serif;
     font-size: 1.1rem;
@@ -254,11 +246,112 @@ section span {
     color: var(--secondary-color);
 }
 
-/* Paragraf — gövde metni */
 section p {
     font-family: Geist, sans-serif;
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.7;
     color: var(--text-color);
+}
+
+footer {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.window {
+    width: 100%;
+    background-color: #1c1822;
+    border: 0.3px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9);
+    overflow: hidden;
+}
+
+.window__titlebar {
+    display: flex;
+    align-items: center;
+    padding: 0.6rem 1rem;
+    background-color: rgba(0, 0, 0, 0.15);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.window__title {
+    font-family: 'Geist Mono', monospace;
+    font-size: 12px;
+    color: var(--muted-text);
+    font-weight: 500;
+    letter-spacing: 0.2px;
+}
+
+.window__body {
+    padding: 1.5rem 1.25rem;
+    font-family: 'Geist Mono', monospace;
+}
+
+.prompt {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cursor {
+    display: inline-block;
+    width: 0.6em;
+    height: 1em;
+    background-color: var(--primary-color);
+    vertical-align: text-bottom;
+    animation: blink 1s step-end infinite;
+}
+
+.cursor:hover {
+    background-color: var(--primary-color);
+}
+
+.cursor:active {
+    background-color: var(--primary-color);
+}
+
+.cursor:disabled {
+    cursor: not-allowed;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+.contact-list__item {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+}
+
+.contact-list dt {
+    color: var(--muted-text);
+}
+
+.contact-list dd {
+    margin: 0;
+    color: var(--secondary-color);
+}
+
+.contact-list a {
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+.contact-list a:hover {
+    text-decoration: underline;
+}
+
+address {
+    font-style: normal;
 }
