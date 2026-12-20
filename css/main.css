@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-color: #221c1a;          /* Sayfa arka plan rengi (koyu kahverengi/siyah) */
+    --text-color: #e2e8f0;        /* Ana yazı rengi (açık gri/mavi) */
+    --primary-color: #a66bff;     /* Birincil renk (mor - başlıklar için) */
+    --secondary-color: #c4b5fd;   /* İkincil renk (hafif mor - alt başlıklar için) */
+    --accent-color: #ff6b6b;      /* Vurgu rengi (kırmızı/sarı - uyarılar için) */
+    --header-bg: #37065d;         /* Navigasyon çubuğu arka plan rengi (koyu mor) */
+    --card-bg: rgba(147, 51, 234, 0.1); /* Kart arka plan rengi (şeffaf mor) */
+    --muted-text: #94a3b8;        /* Soluk yazı rengi (alt bilgiler için) */
+    --border-radius: 10px;        /* Köşe yuvarlama (daha yuvarlak) */
+    --max-width: 1500px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Geist;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 1rem;
+    background-color: var(--header-bg);
+}
+
+.logo {
+    max-height: 100px;
+    width: auto;
+    height: auto;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 2rem;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 0 1rem;
+    padding-right: 2rem;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+.nav-links {
+    color: var(--text-color);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 0 1rem;
+    padding-right: 0px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.nav-links a:hover {
+    border-bottom: 2px solid var(--primary-color);
+    text-decoration: underline;
+    color: var(--primary-color);
+}
+
+nav select {
+    appearance: none;
+    -webkit-appearance: none;
+    font-family: Geist, sans-serif;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+    color: var(--secondary-color);
+    background-color: rgba(0, 0, 0, 0.35);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath d='M0 0h9L4.5 6z' fill='%23a66bff'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.6rem center;
+    border: 1px solid var(--primary-color);
+    border-radius: 0;
+    padding: 0.3rem 1.9rem 0.3rem 0.6rem;
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+nav select:hover {
+    color: var(--text-color);
+    border-color: var(--secondary-color);
+    background-color: rgba(166, 107, 255, 0.15);
+}
+
+nav select:focus-visible {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+}
+
+nav select option {
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 5rem;
+}
+
+section {
+    width: 100%;
+    align-items: center;
+    gap: 1rem;
+}
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1rem;
+    align-items: center;
+    align-content: center;
+    max-width: none;
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.intro__text,
+.plans__text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-self: center;
+}
+
+.intro__text {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.plans__text {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.intro__header,
+.intro__body {
+    text-align: left;
+}
+
+
+.intro__header span,
+.plans__header span {
+    display: block;
+}
+
+.intro img {
+    grid-column: 2;
+    grid-row: 1;
+    width: 70%;
+    height: auto;
+    justify-self: end;       
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr;
+    gap: 1rem;
+    align-items: center;
+    align-content: center;
+    max-width: none;
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.plans__header,
+.plans__body {
+    text-align: right;
+}
+
+.plans img {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 90%;
+    height: auto;
+    justify-self: start;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================================================
+   Section tipografisi: h1, h2, span ve p
+   Geist fontu Google Fonts üzerinden index.html'de yüklüyor.
+   ========================================================== */
+
+/* Başlık 1 — "Efe Yiğit Karakuş" (intro bölümü) */
+section h1 {
+    font-family: Geist, sans-serif;
+    font-size: clamp(2.25rem, 4vw + 1rem, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--primary-color);
+}
+
+/* Başlık 2 — "What is My Destination?" (plans bölümü) */
+section h2 {
+    font-family: Geist, sans-serif;
+    font-size: clamp(1.75rem, 2.5vw + 0.75rem, 2.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--primary-color);
+}
+
+/* Span — alt başlık satırları (ünvan, "Open to" vb.) */
+section span {
+    font-family: Geist, sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    color: var(--secondary-color);
+}
+
+/* Paragraf — gövde metni */
+section p {
+    font-family: Geist, sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--text-color);
+}

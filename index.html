@@ -21,19 +21,55 @@
   <body>
     <header>
       <a href="index.html">
-        <img src="images/logo.png" alt="Web site logo">
+        <img src="images/logo.png" alt="Web site logo" class="logo" />
       </a>
       <nav>
-        <label for="language-select">Language</label>
-        <select id="language-select">
-          <option value="index.html" selected>English</option>
-          <option value="tr/index.html">Türkçe</option>
-        </select>
-        <ul>
-          <li><a href="index.html">Home Page</a></li>
-          <li><a href="blog.html">Blog</a></li>
-        </ul>
+          <ul class="nav-links">
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+          <label for="language-select" class="visually-hidden">Language</label>
+          <select id="language-select">
+            <option value="index.html" selected>English</option>
+            <option value="tr/index.html">Türkçe</option>
+          </select>
       </nav>
     </header>
+    <main>
+      <section class="intro">
+        <div class="intro__text">
+          <div class="intro__header">
+            <h1>Efe Yiğit Karakuş</h1>
+            <span>Aspiring Web Developer · Polymath in Progress</span>
+            <span>Open to: Summer 2027 Internship (Placement)</span>
+          </div>
+          <div class="intro__body">
+            <p>
+              I'm a young enthusiast with a broad range of interests; including software
+              development, technology, Linux, literature, social sciences (such as philosophy or sociology), zoology,
+              popular science, cinematography, music.
+            </p>
+          </div>
+        </div>
+        <img src="images/whoami.png" alt="Terminal illustration introducing myself with the whoami command">
+      </section>
+      <section class="plans">
+        <div class="plans__text">
+          <div class="plans__header">
+            <h2>What is My Destination?</h2>
+            <span>I'm looking for a summer placement, which is a compulsory part of my foundation degree programme.</span>
+          </div>
+          <div class="plans__body">
+            <p>
+              I enrolled on a foundation degree programme this year in Turkiye. However, I plan to secure a place on a
+              full undergraduate degree in Europe. After I graduate, I plan to work as a web developer, I'm currently
+              learning Javascript as part of my journey. At the same time I'll start creating content on YouTube in this
+              year. Also I plan to write books but this is much further down the line.
+            </p>
+          </div>
+        </div>
+        <img src="images/destination.png" alt="A glowing path leading from a terminal to a distant gate">
+      </section>
+    </main>
   </body>
 </html>

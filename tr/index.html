@@ -1,35 +1,75 @@
 <!doctype html>
 <!-- html etiketi: lang="tr", içeriğin Türkçe olduğunu bildirir. Ekran okuyucular için doğru dil karşıdan yüklemesi yapar. -->
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Efe Yiğit Karakuş (Reivun) kişisel portfolyo sitesi."
-    />
-    <meta name="author" content="Efe Yiğit Karakuş" />
-    <link rel="stylesheet" href="../css/main.css" />
-    <title>Efe Yiğit Karakuş | Kişisel Portfolyo</title>
-    <script src="../js/main.js" defer></script>
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+          name="Açıklama"
+          content="Efe Yiğit Karakuş'un kişisel web sitesi"
+  />
+  <meta name="author" content="Efe Yiğit Karakuş" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+          href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap"
+          rel="stylesheet"
+  />
+  <title>Efe Yiğit Karakuş | Kişisel Portfolyo</title>
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
   <header>
     <a href="index.html">
-      <img src="../images/logo.png" alt="Web site logo">
+      <img src="../images/logo.png" alt="Web site logo" class="logo" />
     </a>
     <nav>
-      <label for="language-select">Dil</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+      <label for="language-select" class="visually-hidden">Dil</label>
       <select id="language-select">
         <option value="../index.html">English</option>
         <option value="index.html" selected>Türkçe</option>
       </select>
-      <ul>
-        <li><a href="../index.html">En</a></li>
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li><a href="../blog.html">Blog</a></li>
-      </ul>
     </nav>
-  </header>
+   </header>
+   <main>
+      <section class="intro">
+        <div class="intro__text">
+          <div class="intro__header">
+            <h1>Efe Yiğit Karakuş</h1>
+            <span>Web Geliştirici Adayı · Polimat Yolunda Biri</span>
+            <span>2027 yaz stajına açık</span>
+          </div>
+          <div class="intro__body">
+            <p>
+              Yazılım geliştirme, teknoloji, linux, edebiyat, sosyal bilimler -felsefe ve sosyoloji gibi-, zooloji, popüler
+              bilim, sinematografi ve müzik dahil olmak üzere pek çok alana merak duyan ve ilgisi olan bir gencim.
+            </p>
+          </div>
+        </div>
+        <img src="../images/whoami.png" alt="whoami komuduyla kendimi tanıttığım terminal ilüstrasyonu">
+      </section>
+      <section class="plans">
+        <div class="plans__text">
+          <div class="plans__header">
+            <h2>Planlarim Neler?</h2>
+            <span>Üniversitemin gerekliliği olarak yaz stajı arıyorum</span>
+          </div>
+          <div class="plans__body">
+            <p>
+              Bu yıl Türkiye'de bir ön lisans programına başladım. Ancak Avrupa'da tam zamanlı bir lisans programına
+              yerleşmeyi planlıyorum. Mezun olduktan sonra web geliştiricisi olarak çalışacağım. Şu anda bu hedefime doğru
+              ilerlerken JavaScript öğreniyorum. Bu yıl aynı zamanda YouTube'da içerik üretmeye başlayacağım. Kitap yazmayı
+              da planlıyorum, ancak bu hedefim daha uzun vadeli.
+            </p>
+          </div>
+        </div>
+        <img src="../images/destination.png" alt="Bir terminalden uzaktaki bir kapıya uzanan ışıklı bir yol">
+      </section>
+   </main>
   </body>
 </html>
