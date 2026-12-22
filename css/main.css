@@ -5,16 +5,21 @@
 }
 
 :root {
-    --bg-color: #221c1a;          /* Sayfa arka plan rengi (koyu kahverengi/siyah) */
-    --text-color: #e2e8f0;        /* Ana yazı rengi (açık gri/mavi) */
-    --primary-color: #a66bff;     /* Birincil renk (mor - başlıklar için) */
-    --secondary-color: #c4b5fd;   /* İkincil renk (hafif mor - alt başlıklar için) */
-    --accent-color: #ff6b6b;      /* Vurgu rengi (kırmızı/sarı - uyarılar için) */
-    --header-bg: #37065d;         /* Navigasyon çubuğu arka plan rengi (koyu mor) */
-    --card-bg: rgba(147, 51, 234, 0.1); /* Kart arka plan rengi (şeffaf mor) */
-    --muted-text: #94a3b8;        /* Soluk yazı rengi (alt bilgiler için) */
-    --border-radius: 10px;        /* Köşe yuvarlama (daha yuvarlak) */
-    --max-width: 1500px;
+    --bg-color: #17141A;         /* Sayfa arka planı (mora çalan siyah) */
+    --text-color: #ECE8F0;       /* Ana yazı */
+    --primary-color: #A78BCA;    /* Sakin mor: başlıklar */
+    --secondary-color: #E0A458;  /* Açık mor: alt başlıklar */
+    --accent-color: #CDBCE3;     /* Amber: link, buton, hover */
+    --header-bg: #4A3866;        /* Üst bar */
+    --card-bg: #211C27;          /* Kartlar */
+    --muted-text: #A9A1B3;       /* Soluk yazı */
+
+    /* Yeni eklenenler */
+    --card-inner-bg: #2B2433;    /* Kart içindeki kutular */
+    --border-color: #3A3145;     /* Kenarlıklar */
+    --danger-color: #E07A7A;     /* Hata ve uyarılar */
+    
+    --border-radius: 10px;
 }
 
 body {
@@ -89,9 +94,9 @@ nav {
 }
 
 .nav-links a:hover {
-    border-bottom: 2px solid var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
     text-decoration: underline;
-    color: var(--primary-color);
+    color: var(--accent-color);
 }
 
 nav select {
@@ -103,7 +108,7 @@ nav select {
     letter-spacing: 0.02em;
     color: var(--secondary-color);
     background-color: rgba(0, 0, 0, 0.35);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath d='M0 0h9L4.5 6z' fill='%23a66bff'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath d='M0 0h9L4.5 6z' fill='%23A78BCA'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 0.6rem center;
     border: 1px solid var(--primary-color);
@@ -114,13 +119,13 @@ nav select {
 }
 
 nav select:hover {
-    color: var(--text-color);
-    border-color: var(--secondary-color);
-    background-color: rgba(166, 107, 255, 0.15);
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+    background-color: var(--card-bg);
 }
 
 nav select:focus-visible {
-    outline: 2px solid var(--secondary-color);
+    outline: 2px solid var(--accent-color);
     outline-offset: 2px;
 }
 
@@ -177,9 +182,14 @@ section {
     text-align: left;
 }
 
+.intro__header h1,
+.plans__header h2 {
+    color: var(--primary-color);
+}
 
 .intro__header span,
 .plans__header span {
+    color: var(--secondary-color);
     display: block;
 }
 
@@ -262,8 +272,8 @@ footer {
 
 .window {
     width: 100%;
-    background-color: #1c1822;
-    border: 0.3px solid rgba(255, 255, 255, 0.08);
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
     border-radius: var(--border-radius) var(--border-radius) 0 0;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9);
     overflow: hidden;
@@ -273,8 +283,8 @@ footer {
     display: flex;
     align-items: center;
     padding: 0.6rem 1rem;
-    background-color: rgba(0, 0, 0, 0.15);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    background-color: var(--card-inner-bg);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .window__title {
@@ -340,16 +350,17 @@ footer {
 
 .contact-list dd {
     margin: 0;
-    color: var(--secondary-color);
+    color: var(--accent-color);
 }
 
 .contact-list a {
     text-decoration: none;
-    color: var(--secondary-color);
+    color: var(--accent-color);
 }
 
 .contact-list a:hover {
     text-decoration: underline;
+    color: var(--accent-color);
 }
 
 address {
